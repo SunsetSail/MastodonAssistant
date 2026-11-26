@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>Mastodon助手</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1 data-i18n="name">Mastodon助手</h1>
+    <p class="sub" data-i18n="tagline"></p>
+
+    <label class="field">
+      <span class="label" data-i18n="languageLabel"></span>
+      <select id="language">
+        <option value="zh">中文</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+
+    <label class="field">
+      <span class="label" data-i18n="instanceLabel"></span>
+      <div class="row">
+        <input id="home" type="text" placeholder="mastodon.social" autocomplete="off" spellcheck="false">
+        <button id="detect" class="ghost" type="button" data-i18n="detect"></button>
+      </div>
+    </label>
+    <p id="result" class="hint" hidden></p>
+
+    <label class="check">
+      <input id="interceptFollow" type="checkbox">
+      <span data-i18n="intercept"></span>
+    </label>
+
+    <div class="preview" id="preview"></div>
+
+    <div class="foot">
+      <button id="save" class="primary" type="button" data-i18n="save"></button>
+      <span id="toast" class="toast" hidden></span>
+    </div>
+
+    <p class="tip" data-i18n="usage"></p>
+  </main>
+
+  <script src="core.js"></script>
+  <script src="i18n.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
